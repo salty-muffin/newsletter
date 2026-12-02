@@ -18,7 +18,7 @@
 			<Section class="text-center">
 				<Img
 					src="/public/acconw_instal_01.jpg"
-					alt="Still: Gravity Will Take Us All"
+					alt="View: A Cybernetic Conjuring of Norbert Wiener"
 					width="720"
 					height="405"
 					class="my-8 sm:my-6 h-auto bg-neutral-800 text-neutral-400 text-sm"
@@ -61,7 +61,7 @@
 			<Section class="text-center">
 				<Img
 					src="/public/acconw_instal_02.jpg"
-					alt="Still: A Cybernetic Conjuring of Norbert Wiener"
+					alt="View: A Cybernetic Conjuring of Norbert Wiener"
 					width="720"
 					height="405"
 					class="my-8 sm:my-6 h-auto bg-neutral-800 text-neutral-400 text-sm"
